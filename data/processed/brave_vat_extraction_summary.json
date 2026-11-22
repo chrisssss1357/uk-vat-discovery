@@ -1,0 +1,11 @@
+{
+  "GeneratedAtUTC": "2026-11-21T16:04:53.915596+00:00",
+  "ResponsesProcessed": 895,
+  "SearchResultsAnalyzed": 638,
+  "SearchResultsWithCandidates": 72,
+  "EvidenceRecords": 110,
+  "DistinctCompanyVATPairs": 33,
+  "CompaniesWithCandidates": 20,
+  "CompaniesWithMultipleCandidates": 6,
+  "CandidateStatus": "unverified"
+}

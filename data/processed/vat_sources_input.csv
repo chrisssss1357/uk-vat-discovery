@@ -1,0 +1,4 @@
+CompanyNumber,CompanyName,SourceType,SourceURL
+01856573,MASTERS PHARMACEUTICALS LIMITED,local_demo,data/raw/vat_demo.html
+02978741,BEST WINDINGS LIMITED,local_demo,data/raw/vat_demo_best_windings.html
+17175191,STRIVAST LTD,local_demo,data/raw/vat_demo_no_vat.html

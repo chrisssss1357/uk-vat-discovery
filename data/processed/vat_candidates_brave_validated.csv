@@ -1,0 +1,4 @@
+﻿CompanyNumber,CompanyName,VATNumber,SourceURL,DiscoveryMethod,ChecksumResult,VerificationStatus
+01856573,MASTERS PHARMACEUTICALS LIMITED,GB424154087,http://www.vat-lookup.co.uk/verify/vat_check.php/VATNumber/GB424154087,brave_url,True,not_checked
+01856573,MASTERS PHARMACEUTICALS LIMITED,GB812897112,http://www.vat-lookup.co.uk/verify/vat_check.php/VATNumber/GB812897112,brave_url,True,not_checked
+02978741,BEST WINDINGS LIMITED,GB638026737,http://www.vat-lookup.co.uk/verify/vat_check.php/VATNumber/GB638026737,brave_url,True,not_checked
