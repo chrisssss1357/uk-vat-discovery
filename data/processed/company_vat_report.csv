@@ -1,3 +1,0 @@
-﻿CompanyNumber,CompanyName,CandidateCount,PreferredVAT,AlternativeVATs,SelectionStatus,PreferredOwnershipAssessment,PreferredEvidenceStatus,VerificationStatuses,ReviewStatus
-01856573,MASTERS PHARMACEUTICALS LIMITED,2,GB424154087,GB812897112,preferred_candidate,strong_candidate,company_vat_explicit_match,not_checked,alternative_review_required
-02978741,BEST WINDINGS LIMITED,1,GB638026737,,single_candidate,unconfirmed,url_only,not_checked,ownership_evidence_required

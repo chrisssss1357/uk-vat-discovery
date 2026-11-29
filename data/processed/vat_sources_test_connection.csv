@@ -1,3 +1,0 @@
-CompanyNumber,CompanyName,SourceType,SourceURL
-17175191,STRIVAST LTD,connection_demo,https://127.0.0.1:9999/vat
-02978741,BEST WINDINGS LIMITED,local_demo,data/raw/vat_demo_best_windings.html

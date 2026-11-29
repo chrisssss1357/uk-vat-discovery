@@ -1,5 +1,45 @@
+# Ignor mediile virtuale Python
 venv/
+.venv/
+
+# Ignor fisierele generate de Python
 __pycache__/
-.env
 *.pyc
+*.pyo
+*.pyd
+
+# Ignor cache-urile instrumentelor de testare
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Ignor configuratiile care pot contine credentiale
+.env
+.env.*
+!.env.example
+
+# Ignor datele brute, arhivele si copiile de siguranta
 data/raw/
+data/archive/
+data/backups/
+data/processed/backup_before_raf/
+data/processed/archive_consolidated_before_raf/
+
+# Ignor arhivele temporare de analiza
+/vat_csv_review.zip
+/vat_src_review.zip
+
+# Ignor copiile de siguranta ale configuratiei Git
+.gitignore.backup_before_fix
+
+# Ignor fisierele temporare ale sistemului de operare
+Thumbs.db
+.DS_Store
+
+# Ignor fisierul utilizat pentru blocarea executiilor Brave
+/data/processed/brave_executor.lock
+
+# Rapoarte generate prin executii ulterioare
+reports/generated/

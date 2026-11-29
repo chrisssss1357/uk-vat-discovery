@@ -8,6 +8,7 @@ import urllib.parse
 import urllib.request
 import msvcrt
 
+from dotenv import load_dotenv
 from contextlib import contextmanager
 from datetime import datetime, timezone
 from pathlib import Path
@@ -251,11 +252,11 @@ def recover_saved_responses(
 def execute_brave_search_batch(
     batch_csv,
     search_log_csv,
-    max_requests=895,
+    max_requests=1200,
     dry_run=True,
     confirm_live=False,
-    attempts_csv="data/processed/brave_api_attempts.csv",
-    response_directory="data/raw/brave_responses",
+    attempts_csv="data/processed/brave_api_attempts_v2.csv",
+    response_directory="data/raw/brave_responses_v2",
 ):
     # Verific limita solicitata
     if max_requests <= 0:
@@ -280,11 +281,14 @@ def execute_brave_search_batch(
                 "Executia LIVE necesita confirm_live=True."
             )
 
-        api_key = os.environ.get("BRAVE_API_KEY")
+        project_root = Path(__file__).resolve().parent.parent
+        load_dotenv(project_root / ".env")
+
+        api_key = os.environ.get("BRAVE_SEARCH_API_KEY")
 
         if not api_key:
             raise RuntimeError(
-                "Variabila BRAVE_API_KEY lipseste."
+                "Variabila BRAVE_SEARCH_API_KEY lipseste."
             )
     else:
         api_key = None
@@ -364,6 +368,8 @@ def execute_brave_search_batch(
             parameters = urllib.parse.urlencode({
                 "q": search_query,
                 "count": 5,
+                "country": "GB",
+                "search_lang": "en",
             })
 
             request = urllib.request.Request(
